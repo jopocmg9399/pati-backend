@@ -1,0 +1,6 @@
+services:
+- type: web
+  name: pati-backend
+  env: docker
+  plan: free
+  dockerfilePath: ./Dockerfile
